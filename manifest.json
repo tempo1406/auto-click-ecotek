@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Click on Timer End",
+  "version": "1.0",
+  "description": "Automatically clicks a button when a countdown timer reaches zero",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["*://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["inject.js"],
+      "matches": ["*://*/*"]
+    }
+  ]
+}
